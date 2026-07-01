@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 1st Monthsary ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= LOCK SCREEN ================= -->
+<section id="lockScreen" class="screen active">
+
+    <h1 id="time">12:00</h1>
+    <p id="date">Loading...</p>
+
+    <div class="lockBox">
+
+        <h2>Enter Passcode</h2>
+
+        <div id="dots">
+            <span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="keypad">
+
+            <button onclick="press(1)">1</button>
+            <button onclick="press(2)">2</button>
+            <button onclick="press(3)">3</button>
+
+            <button onclick="press(4)">4</button>
+            <button onclick="press(5)">5</button>
+            <button onclick="press(6)">6</button>
+
+            <button onclick="press(7)">7</button>
+            <button onclick="press(8)">8</button>
+            <button onclick="press(9)">9</button>
+
+            <button onclick="clearCode()">⌫</button>
+            <button onclick="press(0)">0</button>
+            <button onclick="checkCode()">✔</button>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= LOADING ================= -->
+<section id="loadingScreen" class="screen">
+
+    <h1>Loading our memories... ❤️</h1>
+
+    <div class="loader">
+        <div id="progress"></div>
+    </div>
+
+</section>
+
+<!-- ================= WELCOME ================= -->
+<section id="welcomeScreen" class="screen">
+
+    <h1>Happy 1st Monthsary ❤️</h1>
+
+    <p>
+        Thank you for spending one wonderful month with me.
+        This is only the beginning of our beautiful story.
+    </p>
+
+    <button onclick="goAlbum()">Begin Our Journey ❤️</button>
+
+</section>
+
+<!-- ================= ALBUM ================= -->
+<section id="albumScreen" class="screen">
+
+    <h1>📸 Our Memories</h1>
+
+    <div class="gallery">
+
+        <img src="cute.jpg">
+        <img src="cute1.jpg">
+        <img src="cute5.jpg">
+        <img src="cute4.jpg">
+
+    </div>
+
+    <button onclick="goTimeline()">Continue ❤️</button>
+
+</section>
+
+<!-- ================= TIMELINE ================= -->
+<section id="timelineScreen" class="screen">
+
+    <h1>❤️ Our Journey</h1>
+
+    <div class="event">
+        <h2>🌸 We Met</h2>
+        <p>The day everything started.</p>
+    </div>
+
+    <div class="event">
+        <h2>💬 We Started Talking</h2>
+        <p>Every message made my day better.</p>
+    </div>
+
+    <div class="event">
+        <h2>💕 We Became Us</h2>
+        <p>The happiest moment ever.</p>
+    </div>
+
+    <div class="event">
+        <h2>🎉 First Monthsary</h2>
+        <p>And this is only the beginning ❤️</p>
+    </div>
+
+    <button onclick="goLetter()">Continue 💌</button>
+
+</section>
+
+<!-- ================= LETTER ================= -->
+<section id="letterScreen" class="screen">
+
+    <h1>💌 A Letter For You</h1>
+
+    <div class="letterBox" onclick="openLetter()">
+
+        <div id="letter">
+
+            <p id="typedText"></p>
+
+        </div>
+
+    </div>
+<button onclick="goGift()">Open Gift 🎁</button>
+</section>
+<!-- ================= GIFT SCREEN ================= -->
+<section id="giftScreen" class="screen">
+
+    <h1>🎁 A Surprise For You</h1>
+
+    <div class="giftBox" onclick="openGift()">
+        🎀📦
+    </div>
+
+    <p id="giftMessage">Tap the box...</p>
+
+    <button onclick="goLetter()">⬅ Back</button>
+
+</section>
+<!-- ================= FIREWORKS ENDING ================= -->
+<section id="finalScreen" class="screen">
+
+    <h1>💖 Happy 1st Monthsary 💖</h1>
+
+    <p>You are my favorite person ❤️</p>
+
+</section>
+<!-- ================= MUSIC ================= -->
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn" onclick="toggleMusic()" style="
+position:fixed;
+bottom:20px;
+right:20px;
+padding:10px 15px;
+border-radius:20px;
+background:#ff4f8a;
+color:white;
+border:none;
+z-index:999;
+">
+🎵 Music
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
